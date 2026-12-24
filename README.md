@@ -28,6 +28,14 @@ The files windows.json, mac.json and android.json are for the apps' own updates.
 
 The version number is the same on every device. A change for only some of them says which.
 
+### 0.5.15
+
+24 December 2026
+
+- TV boxes: up and down on the remote now change the volume, so left and right move on to the other buttons.
+- English subtitles are on from the start. If you turn them off or pick another language, that's remembered.
+- Films and series play in English when they have English sound. If you pick another language under Sound, that's remembered too.
+
 ### 0.5.14
 
 24 December 2026
