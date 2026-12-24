@@ -18,8 +18,8 @@ These links always give the newest version.
 
 Streamko comes without a source of streams. It asks for one the first time it opens.
 
-The Windows and Android apps update themselves. For a new Mac version, download it again.
+The apps update themselves. On a Mac, that starts with 0.5.13, and Streamko has to be in Applications. If you have an older one there, download it once more.
 
 Streamko includes ffmpeg, which is under the GPL, version 3. Its source code is at https://github.com/FFmpeg/FFmpeg.
 
-The files windows.json and android.json are for the apps' own updates.
+The files windows.json, mac.json and android.json are for the apps' own updates.
