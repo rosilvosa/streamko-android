@@ -23,3 +23,135 @@ The apps update themselves. On a Mac, that starts with 0.5.13, and Streamko has 
 Streamko includes ffmpeg, which is under the GPL, version 3. Its source code is at https://github.com/FFmpeg/FFmpeg.
 
 The files windows.json, mac.json and android.json are for the apps' own updates.
+
+## What's new
+
+The version number is the same on every device. A change for only some of them says which.
+
+### 0.5.14
+
+24 December 2026
+
+- Shows what's new after each update.
+- Every version and what changed in it is listed under What's new, at the bottom of Home.
+
+### 0.5.13
+
+24 December 2026
+
+- Mac: Streamko now updates itself, as it does on Windows and Android.
+
+### 0.5.12
+
+24 December 2026
+
+- Windows and Mac: can be downloaded from the same page as the Android app.
+- Windows: updates no longer need a GitHub sign-in.
+- Windows, Mac and Android: a Paste link button on Home adds your first source.
+
+### 0.5.11
+
+24 December 2026
+
+- Fixed: the left and right keys always skip back and forward in a film.
+- Fixed: on wide screens, the box for adding a source was partly covered.
+
+### 0.5.10
+
+24 December 2026
+
+- Play trailer on films and series.
+- Skip intro, for episodes where the start and end of the intro are known.
+- Windows, Mac and Android: a mini player, to keep watching in a small window while you do something else.
+- Mac: the first version.
+
+### 0.5.9
+
+24 December 2026
+
+- Korean, Japanese and Chinese series and anime on Home, in their own language with subtitles.
+- Android: nothing is hidden behind the phone's own bars any more.
+
+### 0.5.8
+
+24 December 2026
+
+- Back goes from an episode to its series, so you don't have to pick a stream again.
+- Android: Streamko now updates itself.
+
+### 0.5.7
+
+24 December 2026
+
+- Windows and Android: download films and episodes to watch offline.
+- Remove titles right where you see them in your library.
+- The Next episode button now says so in words.
+
+### 0.5.6
+
+24 December 2026
+
+- A featured title at the top of Home, which you can save from there.
+- Phones: tap a side of the film twice to skip, and slide up or down for brightness and volume.
+
+### 0.5.5
+
+24 December 2026
+
+- Moves on to another stream by itself when one doesn't play.
+- A short list of the best streams. Phones get at most 1080p.
+- The next episode plays by itself, and episodes have pictures.
+- Choose the language of the sound.
+- Remove titles from your library.
+- Films start again where you left off without searching from the start.
+
+### 0.5.4
+
+24 December 2026
+
+- Android: fixed films that didn't play when they had their own subtitles.
+
+### 0.5.3
+
+24 December 2026
+
+- Symbols instead of words on the player's buttons.
+- Tapping a film shows the buttons and no longer pauses it.
+- Phones: Play is at the top of a film's page.
+- Windows: Streamko now updates itself.
+
+### 0.5.2
+
+24 December 2026
+
+- Phones: films fill the whole screen when it's sideways, and loading shows in the middle.
+
+### 0.5.1
+
+24 December 2026
+
+- Fixed: the picture twitched when you pressed Play or Pause.
+
+### 0.5.0
+
+24 December 2026
+
+- Volume control that goes up to 200%.
+- Android: the first version, for phones and TV boxes.
+
+### 0.4.0
+
+24 December 2026
+
+- Continue watching: carry on where you left off.
+- Subtitles.
+- Arrows to move through the rows on Home, and See all.
+- Windows: a proper installer.
+- LG TV: the first version.
+
+### 0.1.0
+
+24 December 2026
+
+- The first version: find films and series, and play them inside the app.
+- Skip to any moment, and switch to another stream while watching.
