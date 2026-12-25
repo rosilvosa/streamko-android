@@ -28,6 +28,13 @@ The files windows.json, mac.json and android.json are for the apps' own updates.
 
 The version number is the same on every device. A change for only some of them says which.
 
+### 0.5.21
+
+25 December 2026
+
+- Videoke: give your name on the phone remote, and everyone sees who reserved each song.
+- Videoke: the singing screen shows who and what is next, also with the bigger picture.
+
 ### 0.5.20
 
 25 December 2026
