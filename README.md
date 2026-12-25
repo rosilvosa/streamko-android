@@ -28,6 +28,13 @@ The files windows.json, mac.json and android.json are for the apps' own updates.
 
 The version number is the same on every device. A change for only some of them says which.
 
+### 0.5.16
+
+25 December 2026
+
+- Windows and Android: volume above 100% is now much louder, all the way up to 200%.
+- Mac: the volume stops at 100%, because going higher made no difference there. Use the Mac's own volume for more.
+
 ### 0.5.15
 
 24 December 2026
