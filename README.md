@@ -28,6 +28,14 @@ The files windows.json, mac.json and android.json are for the apps' own updates.
 
 The version number is the same on every device. A change for only some of them says which.
 
+### 0.5.17
+
+25 December 2026
+
+- Videoke: find karaoke songs, reserve the next ones, and sing along. It's at the top, next to Library.
+- Videoke: a phone can be the remote for it, on the same Wi-Fi. Point its camera at the code on the screen, or choose it under Videoke in the Android app.
+- Windows, Mac and Android: Videoke can score your singing if there's a microphone. Turn it on under Videoke.
+
 ### 0.5.16
 
 25 December 2026
