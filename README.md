@@ -28,6 +28,12 @@ The files windows.json, mac.json and android.json are for the apps' own updates.
 
 The version number is the same on every device. A change for only some of them says which.
 
+### 0.5.18
+
+25 December 2026
+
+- Play on a TV: press the new TV button in the player to send a film from your phone or computer to a smart TV or Chromecast on the same Wi-Fi. Pause, skip and change the volume from there.
+
 ### 0.5.17
 
 25 December 2026
