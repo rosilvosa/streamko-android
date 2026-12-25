@@ -28,6 +28,14 @@ The files windows.json, mac.json and android.json are for the apps' own updates.
 
 The version number is the same on every device. A change for only some of them says which.
 
+### 0.5.20
+
+25 December 2026
+
+- Android TV: Videoke asks YouTube for a lighter picture, and sharing uses less of the TV's Wi-Fi, so songs should stop less often.
+- Videoke has a new look: a songbook list, the reserved songs beside the picture, and a title that fills with colour as the song plays.
+- Videoke: the phone remote has a volume slider.
+
 ### 0.5.19
 
 25 December 2026
