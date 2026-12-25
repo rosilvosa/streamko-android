@@ -28,6 +28,16 @@ The files windows.json, mac.json and android.json are for the apps' own updates.
 
 The version number is the same on every device. A change for only some of them says which.
 
+### 0.5.19
+
+25 December 2026
+
+- Android TV: films start with a stream that the TV can play smoothly, and a lighter one is offered if it struggles.
+- Android TV: pressing up, down or Enter after typing a search goes to the results.
+- Android: no more stretched play button while a film loads.
+- Videoke: shows the time left in the song, and how many songs are reserved and how long they take. The phone remote shows it too.
+- Videoke: no more score when nobody sings. Music from the speakers no longer counts, and singing only a little gives a low score.
+
 ### 0.5.18
 
 25 December 2026
