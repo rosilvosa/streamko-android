@@ -28,6 +28,14 @@ The files windows.json, mac.json and android.json are for the apps' own updates.
 
 The version number is the same on every device. A change for only some of them says which.
 
+### 0.5.23
+
+26 December 2026
+
+- Films start in full screen, and sideways on phones. The full-screen button or Escape goes back.
+- Windows and Mac: the mini player opens and closes properly from full screen.
+- Mac: Escape and the other keys keep working after full screen.
+
 ### 0.5.22
 
 26 December 2026
