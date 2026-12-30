@@ -28,6 +28,20 @@ The files windows.json, mac.json and android.json are for the apps' own updates.
 
 The version number is the same on every device. A change for only some of them says which.
 
+### 0.5.25
+
+29 December 2026
+
+- Films no longer start in full screen, or sideways on phones. The full-screen button still does both.
+- The Next episode button only shows near the end of an episode.
+- LG TV: when YouTube stops a Videoke song after a minute, Streamko opens it in the TV's YouTube app.
+
+### 0.5.24
+
+28 December 2026
+
+- Windows and Mac: choose which drive films are kept on, with Change drive in Downloads.
+
 ### 0.5.23
 
 26 December 2026
