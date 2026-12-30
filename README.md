@@ -28,6 +28,13 @@ The files windows.json, mac.json and android.json are for the apps' own updates.
 
 The version number is the same on every device. A change for only some of them says which.
 
+### 0.5.26
+
+30 December 2026
+
+- Skip recap, Skip intro and the buttons on the next episode card can be clicked again while the controls show.
+- Those buttons no longer jump away from the mouse.
+
 ### 0.5.25
 
 29 December 2026
